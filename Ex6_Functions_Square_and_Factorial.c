@@ -32,7 +32,3 @@ int factorial(int n)
     }
 }
 
-OUTPUT
-Enter a number: 5 
-Square of 5 = 25 
-Factorial of 5 = 120
