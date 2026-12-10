@@ -21,11 +21,3 @@ int main()
     printf("\nConcatenated string = %s", str1);
     return 0;
 }
-
-// OUTPUT
-Enter the first string: Hello 
-Enter the second string: World
-Length of first string = 5 
-Copied string = Hello 
-Both strings are not equal 
-Concatenated string = HelloWorld
